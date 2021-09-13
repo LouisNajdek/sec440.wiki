@@ -107,3 +107,37 @@
 `set high-availability vrrp group VyosLAN virtual-address VIRTUAL_IP_ADDRESS`
 
 ## Web01 SSH 
+
+Find the line in /etc/ssh/sshd_config and edit the line 
+
+`PermitRootLogin yes` 
+
+to read
+
+`PermitRootLogin no`
+
+## Web01 MFA
+
+I followed an online tutorial to do this ([found here](https://www.schalley.eu/2019/02/09/adding-more-security-on-centos-7-with-google-authenticator/)). The instructions were as follows
+
+`yum install https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm`
+
+`yum install google-authenticator`
+
+`google-authenticator`
+
+edit file /etc/pam.d/sshd
+
+add line 
+
+`auth required pam_google_authenticator.so`
+
+edit the ssh config file
+
+`vi /etc/ssh/sshd_config`
+
+Enable 2 factor challenge response authentication by updating to this line
+
+`ChallengeResponseAuthentication yes`
+
+restart sshd
