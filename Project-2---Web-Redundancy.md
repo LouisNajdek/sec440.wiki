@@ -24,3 +24,7 @@ use haproxy, uses tabs for config instead spaces
 https://kifarunix.com/install-and-setup-haproxy-on-ubuntu-20-04/
 
 if you need to open port, sudo iptables -A INPUT p- tcp --dport 80 -j ACCEPT
+
+https://docs.oracle.com/cd/E37670_01/E41138/html/section_sm3_svy_4r.html
+
+UPDATE HAPROXY IPS TO BE THE VIRTUAL IP
