@@ -1,6 +1,12 @@
 # [Project Demo Video](https://drive.google.com/file/d/1RJOKGH-JNWseNpd0ocmnacZQj5yuuGNj/view?usp=sharing)
 
 ***
+
+# Reflections
+
+I had never configured MFA, and it wasn't as bad as I thought it'd be to set up. I will definitely be using this feature on any system I set up in the future after seeing it's ease of use. I had to get back into the swing of setting up the vyos firewalls which caused some slow downs and re-reading of documentation, but overall I didn't have much issue. I understood the assignment to be setting up a redundant network through vrrp, and testing to make sure that it functions correctly. 
+
+***
 # Configurations
 ## Vyos1 Configurations
 
