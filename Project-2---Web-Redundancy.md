@@ -20,3 +20,5 @@ edited 00-installer-config.yaml
 </pre>
 
 use haproxy, uses tabs for config instead spaces
+
+https://kifarunix.com/install-and-setup-haproxy-on-ubuntu-20-04/
