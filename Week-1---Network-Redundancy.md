@@ -1,0 +1,109 @@
+# [Project Demo Video](https://drive.google.com/file/d/1RJOKGH-JNWseNpd0ocmnacZQj5yuuGNj/view?usp=sharing)
+
+***
+# Configurations
+## Vyos1 Configurations
+
+`config`
+
+`set interfaces ethernet eth0 address IP_ADDRESS`
+
+`set interfaces ethernet eth0 description sec440-wan`
+
+`set interfaces ethernet eth1 address IP_ADDRESS`
+
+`set interfaces ethernet eth1 description sec440-lan`
+
+`set protocols static route 0.0.0.0/0 next-hop IP_ADDRESS`
+
+`set system name-server IP_ADDRESS`
+
+`set nat source rule 10 description `NAT FROM LAN TO DMZ`
+
+`set nat source rule 10 outbound-interface eth0`
+
+`set nat source rule 10 source address LAN_NETWORK_ADDRESS`
+
+`set nat source rule 10 translation address masquerade`
+
+`set dns forwarding listen address LAN_IP_ADDRESS`
+
+`set service dns forwarding allow-from LAN_NETWORK-ADDRESS`
+
+`set high-availability vrrp group Vyos vrid 10`
+
+`set high-availability vrrp group Vyos interface eth0`
+
+`set high-availability vrrp group Vyos virtual-address VIRTUAL_IP_ADDRESS`
+
+`set high-availability vrrp group Vyos priority 100`
+
+`set high-availability vrrp group VyosLAN vrid 10`
+
+`set high-availability vrrp group VyosLAN interface eth0`
+
+`set high-availability vrrp group VyosLAN virtual-address VIRTUAL_IP_ADDRESS`
+
+`set nat destination rule 10 description port forwarding http from wan to web01`
+
+`set nat destination rule 10 destination port 80`
+
+`set nat destination rule 10 inbound-interface eth0`
+
+`set nat destination rule 10 protocol tcp`
+
+`set nat destination rule 10 translation address IP_ADDRESS_OF_WEBSERVER`
+
+`set nat destination rule 10 description port forwarding ssh from wan to web01`
+
+`set nat destination rule 10 destination port 22`
+
+`set nat destination rule 10 inbound-interface eth0`
+
+`set nat destination rule 10 protocol tcp`
+
+`set nat destination rule 10 translation address IP_ADDRESS_OF_WEBSERVER`
+
+## Vyos2 Configurations
+
+`config`
+
+`set interfaces ethernet eth0 address IP_ADDRESS`
+
+`set interfaces ethernet eth0 description sec440-wan`
+
+`set interfaces ethernet eth1 address IP_ADDRESS`
+
+`set interfaces ethernet eth1 description sec440-lan`
+
+`set protocols static route 0.0.0.0/0 next-hop IP_ADDRESS`
+
+`set system name-server IP_ADDRESS`
+
+`set nat source rule 10 description `NAT FROM LAN TO DMZ`
+
+`set nat source rule 10 outbound-interface eth0`
+
+`set nat source rule 10 source address LAN_NETWORK_ADDRESS`
+
+`set nat source rule 10 translation address masquerade`
+
+`set dns forwarding listen address LAN_IP_ADDRESS`
+
+`set service dns forwarding allow-from LAN_NETWORK-ADDRESS`
+
+`set high-availability vrrp group Vyos vrid 10`
+
+`set high-availability vrrp group Vyos interface eth0`
+
+`set high-availability vrrp group Vyos virtual-address VIRTUAL_IP_ADDRESS`
+
+`set high-availability vrrp group Vyos priority 100`
+
+`set high-availability vrrp group VyosLAN vrid 10`
+
+`set high-availability vrrp group VyosLAN interface eth0`
+
+`set high-availability vrrp group VyosLAN virtual-address VIRTUAL_IP_ADDRESS`
+
+## Web01 SSH 
