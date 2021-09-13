@@ -22,3 +22,5 @@ edited 00-installer-config.yaml
 use haproxy, uses tabs for config instead spaces
 
 https://kifarunix.com/install-and-setup-haproxy-on-ubuntu-20-04/
+
+if you need to open port, sudo iptables -A INPUT p- tcp --dport 80 -j ACCEPT
