@@ -8,6 +8,9 @@ Configured to add new interface eth2 for opt subnet, nat translation, and added 
 ## ha1
 
 <pre> 
+
+Netplan Config
+
 edited 00-installer-config.yaml
   networking:
     ethernets:
