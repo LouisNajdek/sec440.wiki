@@ -82,4 +82,6 @@ vrrp_instance VRRP1 {
 
 if you need to open port, sudo iptables -A INPUT p- tcp --dport 80 -j ACCEPT
 
+# Web02
 
+Configured apache web server on web02 with different index page, followed same procedure as web01 which can be seen in the documentation for week 1.
