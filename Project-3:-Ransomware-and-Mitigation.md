@@ -10,6 +10,7 @@ The creation of the ransomware script involved using the script to download two 
 [Ransomware Code](https://github.com/LouisNajdek/sec440/blob/main/ransomwareconcept.ps1)
 ### Decryption Script
 The decryption script requires the symmetric key and the encrypted file list in order to function. When it has those, it deletes the encrypted files and replaces them with the unencrypted versions. It does so by deleting all files with the .gpg extension. A message then notifies the user that their files have been decrypted. 
+
 [Decryption Script](https://github.com/LouisNajdek/sec440/blob/main/decrypt.ps1)
 ## Ransomware Mitigation Process
 
