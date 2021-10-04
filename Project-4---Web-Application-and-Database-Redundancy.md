@@ -15,3 +15,7 @@ edited 00-installer-config.yaml
                 - VIRTUAL_IP_OPT
     version: 2
 </pre>
+
+Mariadb installed but not configured on all systems
+
+`sudo apt install mariadb-server -y`
