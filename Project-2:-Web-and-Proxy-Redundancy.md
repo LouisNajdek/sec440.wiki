@@ -9,6 +9,8 @@ Changed the ip address of the HTTP port forwarding to reflect the new virtual IP
 
 # ha1 & ha2
 
+Netplan is located at /etc/netplan
+
 
 ### Netplan Config
 <pre> 
@@ -26,7 +28,9 @@ edited 00-installer-config.yaml
     version: 2
 </pre>
 
+`sudo netplan apply`
 ## HAProxy
+
 
 I used HAProxy as my proxy server, which required me to install some repositories.
 
