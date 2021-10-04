@@ -5,7 +5,9 @@
 ## Ransomware Scripts Creation:
 
 ### Encryption Script
-The creation of the ransomware script involved using the script to download two tools from online, GNUPG and Posh-SSH. GNUPG was used for the encryption of the files within the script and Posh-SSH was used to send the Symmetric key and encrypted file list back over. Within the script, the original files are deleted and replaced with the encrypted ones. The victim then has to pay the attacker for them to scp the symmetric key and the encrypted file list back over. The script throws many errors but otherwise does run. The script was not able to be configured to use the public key to encrypt the symmetric key in the script, so the symmetric key is immediately scp'd back to the attacker and is deleted on the victim PC. A message notifies the user that their files have been encrypted and they must make a payment to a (fake) bitcoin address.
+The creation of the ransomware script involved using the script to download two tools from online, GNUPG and Posh-SSH. GNUPG was used for the encryption of the files within the script and Posh-SSH was used to send the Symmetric key and encrypted file list back over. Within the script, the original files are deleted and replaced with the encrypted ones. The victim then has to pay the attacker for them to scp the symmetric key and the encrypted file list back over. The script throws many errors but otherwise does run. The script was not able to be configured to use the public key to encrypt the symmetric key in the script, so the symmetric key is immediately scp'd back to the attacker and is deleted on the victim PC. A message notifies the user that their files have been encrypted and they must make a payment to a (fake) bitcoin address. 
+
+Sources for information in the script are in Louis Najdek's reflection.
 
 [Ransomware Code](https://github.com/LouisNajdek/sec440/blob/main/ransomwareconcept.ps1)
 ### Decryption Script
