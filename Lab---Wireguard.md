@@ -1,3 +1,6 @@
+# [DEMONSTRATION VIDEO](https://drive.google.com/file/d/1qNWGT9izZBUURXbl6BaQZXK0wwBq9F2U/view)
+
+[Click the link above or this text to watch the demonstration video](https://drive.google.com/file/d/1qNWGT9izZBUURXbl6BaQZXK0wwBq9F2U/view)
 ## Prerequisites
 
 Setup an ubuntu 20.04 server on the AWS console. Note the name and public ipv4 address of the server, then download the keypair to your XUbuntu-LAN server. Change the permissions to read only for the downloaded keypair file with 
