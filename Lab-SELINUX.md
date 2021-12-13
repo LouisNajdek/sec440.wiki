@@ -12,3 +12,5 @@ restrictedduser`
  And install the following packages `sudo yum install policycoreutils policycoreutils-python-utils selinux-policy selinux-policy-targeted libselinux-utils setroubleshoot-server setools setools-console mcstrans`
 
 Use ls -lZ to view SELinux information
+
+restorecon will restore default SELinux for file in directory 
